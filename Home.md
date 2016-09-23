@@ -1,7 +1,7 @@
 Welcome to the kilometersMilesConversion wiki!
 
 
-**Question: What is the function of this project? **
+**Question: What is the function of this project?**
 
 Answer: To present potential recruiters the ability and efficiency team members have in organizing together with a common goal in mind. 
 
