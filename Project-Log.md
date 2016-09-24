@@ -29,3 +29,5 @@
 * Built JavaScript Script for the program
 
 * Launched V1.0
+
+* Added additional content including tips, tricks, tables, graphs, and images to boost SEO results of webpage.
