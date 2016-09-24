@@ -1,15 +1,15 @@
-**September 21st 2016**: 
+**September 21 2016**: 
 
 * Project created as an attempt to showcase C++11 Code.
 
-**September 22nd 2016**: 
+**September 22 2016**: 
 *  Project advanced with the addition of team members Kangbo, Alex, and MockingJ
 
 * Project idea expanded to take the original C++11 program and implement it onto the web
 
 * Team members were delegated specific roles in the completion of this project.
 
-**September 23rd 2016**: 
+**September 23 2016**: 
 
 * Project Storyboard created by Kangbo 
 
@@ -22,3 +22,9 @@
 * Addition of JondiParra to repository
 
 * Connected Web App to Google Analytics
+
+**September 24 2016**: 
+
+* Built JavaScript Script for the program
+
+* Launched V1.0
