@@ -7,6 +7,10 @@
 
 * HTML CSS Layout for the website was generated.
 
+* Connected Google Adsense account to Web Application
+
 * Input forms have been implemented and workings on placing the algorithm from the C++11 file into main.js has been started
 
 * Addition of JondiParra to repository
+
+* Connected Web App to Google Analytics
