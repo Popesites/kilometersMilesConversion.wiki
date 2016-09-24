@@ -1,7 +1,13 @@
-**September 21st 2016**: Project created as an attempt to showcase C++11 Code.
+**September 21st 2016**: 
+
+* Project created as an attempt to showcase C++11 Code.
 
 **September 22nd 2016**: 
-*  Project advanced with the addition of team members Kangbo, Alex, and MockingJ. Project idea expanded to take the original C++11 program and implement it onto the web. Team members were delegated specific roles in the completion of this project.
+*  Project advanced with the addition of team members Kangbo, Alex, and MockingJ
+
+* Project idea expanded to take the original C++11 program and implement it onto the web
+
+* Team members were delegated specific roles in the completion of this project.
 
 **September 23rd 2016**: 
 
