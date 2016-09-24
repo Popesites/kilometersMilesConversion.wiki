@@ -5,6 +5,8 @@
 
 **September 23rd 2016**: 
 
+* Project Storyboard created by Kangbo 
+
 * HTML CSS Layout for the website was generated.
 
 * Connected Google Adsense account to Web Application
