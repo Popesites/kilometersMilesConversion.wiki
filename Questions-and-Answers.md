@@ -1,6 +1,6 @@
 **Question: What is the function of this project?**
 
-**Answer**: To present potential recruiters the ability and efficiency team members have in organizing together with a common goal in mind. 
+**Answer**: To rank a page to a top result SEO and gain money from Google Adsense.
 
 **Question: Who will this project help?**
 
