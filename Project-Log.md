@@ -36,4 +36,4 @@
 
 * Succeeded in making money from website, currently profited $3.09 off Adsense account.
 
-* Added content for more to gain from SEO.
+* Added content for further improved SEO results.
