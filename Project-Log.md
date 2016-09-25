@@ -31,3 +31,9 @@
 * Launched V1.0
 
 * Added additional content including tips, tricks, tables, graphs, and images to boost SEO results of webpage.
+
+**September 25 2016**:
+
+* Succeeded in making money from website, currently profited $3.09 off Adsense account.
+
+* Added content for more to gain from SEO.
